@@ -3,7 +3,7 @@
  "package": "aiosmtpd",
  "version": "1.0.0",
  "title": "مكتبة aiosmtpd للغة APL",
- "description": "مكتبة aiosmtpd للغة APL. كلمات عربية للغة APL تلف حزمة aiosmtpd.",
+ "description": "خادم SMTP غير متزامن بأسماء عربية: بروتوكول الوكيل وأنواع أوامره وقراءة بياناته.",
  "entry": "aiosmtpd_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
