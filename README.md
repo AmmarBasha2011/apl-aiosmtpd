@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة aiosmtpd للغة APL
 
 مكتبة aiosmtpd للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiosmtpd`.
